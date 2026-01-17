@@ -7,6 +7,7 @@ import { RouterProvider, createBrowserRouter } from "react-router";
 
 // Import the main app component
 import App from "./App";
+import Programs from "./pages/programs";
 
 // Import additional components for new routes
 // Try creating these components in the "pages" folder
@@ -22,6 +23,10 @@ const router = createBrowserRouter([
   {
     path: "/", // The root path
     element: <App />, // Renders the App component for the home page
+  },
+  {
+    path: "/programs",
+    element: <Programs />,
   },
   // Try adding a new route! For example, "/about" with an About component
 ]);
@@ -56,8 +61,10 @@ createRoot(rootElement).render(
  *        path: "/about",
  *        element: <About />,  // Renders the About component
  *      }
- *
- * 2. Try Nested Routes:
+ */
+
+/**
+  2. Try Nested Routes:
  *    For more complex applications, you can nest routes. This lets you have sub-pages within a main page.
  *    Documentation: https://reactrouter.com/en/main/start/tutorial#nested-routes
  *
